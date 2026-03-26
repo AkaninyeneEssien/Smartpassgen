@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="./images/favicon.svg">
+
+    <title>Password Generator | Essien</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+    <main class="content-container">
+        <div class="heading">
+            <div class="mode-btn-wrapper">
+                <button class="mode-btn">
+                    <img src="./images/moon-icon.svg" alt="mode switch icon" class="darkmode-icon">
+                    <img src="./images/sun-icon.svg" alt="mode switch icon" class="lightmode-icon">
+                </button>
+            </div>
+            <h1 class="title">Generate a <span class="title-accent">random password</span></h1>
+            <p class="subtext">Never use an insecure password again.</p>
+        </div>
+
+        <button id="generate-password-el" class="btn">Generate passwords</button>
+        <input type="number" class="text-field" placeholder="Input no. of characters" id="input-el">
+        <p id="error-message" class="hide">Number of characters must be 8 and aboe</p>
+        <div class="line"></div>
+
+
+        <div class="password-wrapper">            
+            <span class="copy-tooltip-one tooltip hide2" id="copy-tooltip-one-el">Copied</span>
+            <p class="password p-one" id="password-one-el"></p> 
+
+            <span class="copy-tooltip-two tooltip hide2" id="copy-tooltip-two-el">Copied</span>          
+            <p class="password p-two" id="password-two-el"></p>
+        </div>
+
+        <p class="copy-guide hide" id="copy-guide-el">Click on password to copy</p>
+    </main>
+
+    <script type="text/javascript" src="index.js" defer></script>
+</body>
+</html>
