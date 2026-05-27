@@ -1,4 +1,4 @@
-# Smart Password Generator
+# Smartpassgen -  Smart Password Generator
 
 This project is a Password Generator web application built entirely from scratch as part of my progression through the Scrimba Full-Stack Developer Path. The goal was to apply core JavaScript concepts to create a functional and user-friendly tool.
 
