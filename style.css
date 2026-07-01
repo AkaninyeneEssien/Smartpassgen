@@ -17,7 +17,7 @@
 }
 
 body{
-    background-color: var(--bckgr-color);
+    background-color: #534225;
     display: flex;
     align-items: center;
     justify-content: center;
